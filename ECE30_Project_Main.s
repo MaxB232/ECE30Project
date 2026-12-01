@@ -311,7 +311,6 @@ solveKnapsack:
 
 
                                         //Option 2: Include item i-1, if it fits
-// Not sure if I am using list correctly 
         SUBI X2, X22, #1        // x2 = i-1
         LSL X2, X2, #3          // X2 = off set (i-1)*8
         ADD X3, X20, XZR        // X3 becomes weights pointer
